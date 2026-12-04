@@ -41,6 +41,13 @@ const ITEMS = [
     category: 'Beauty & Grooming',
     logo: 'sknforce/assets/img/card-icon.png',
     href: '/sknforce/'
+  },
+  {
+    name: 'Dr. Ali Akram Hassan',
+    slug: 'ali-akram-hassan',
+    category: 'Clinics & Aesthetics',
+    logo: 'ali-akram-hassan/assets/img/favicon-192.png',
+    href: '/ali-akram-hassan/'
   }
 ];
 
